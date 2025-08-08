@@ -1,0 +1,23 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    line-height:7rem;
+    
+}
+button{
+    background-color: black;
+    color:white;
+    font-size: 2rem;
+    border-radius:0.5rem;
+    cursor:pointer;
+    font-weight:600;
+    border:2px solid #21e421;
+    box-shadow: #21e421;
+    margin-top:8rem;
+    margin-left:30rem;
+}
